@@ -1,0 +1,70 @@
+/* MASHI Movers brand tokens.
+   Paste this whole file at the VERY BOTTOM of resources/css/app.css.
+   Change a color here and the whole site and dashboard follow. */
+
+@theme {
+  --color-brand-indigo: #3D47D1;
+  --color-brand-red: #F21926;
+  --color-brand-red-text: #C4121C;
+  --font-display: 'Barlow Condensed', Impact, sans-serif;
+}
+
+:root {
+  --background: #F3F4F6;
+  --foreground: #111827;
+  --card: #FFFFFF;
+  --card-foreground: #111827;
+  --popover: #FFFFFF;
+  --popover-foreground: #111827;
+  --primary: #3D47D1;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E5E7EB;
+  --secondary-foreground: #111827;
+  --muted: #E5E7EB;
+  --muted-foreground: #4B5563;
+  --accent: #E0E3FA;
+  --accent-foreground: #111827;
+  --destructive: #F21926;
+  --destructive-foreground: #FFFFFF;
+  --border: #D9DCE3;
+  --input: #D9DCE3;
+  --ring: #3D47D1;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #111827;
+  --sidebar-primary: #3D47D1;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #E0E3FA;
+  --sidebar-accent-foreground: #111827;
+  --sidebar-border: #D9DCE3;
+  --sidebar-ring: #3D47D1;
+}
+
+.dark {
+  --background: #111827;
+  --foreground: #F3F4F6;
+  --card: #1B2437;
+  --card-foreground: #F3F4F6;
+  --popover: #1B2437;
+  --popover-foreground: #F3F4F6;
+  --primary: #8F98F5;
+  --primary-foreground: #111827;
+  --secondary: #2C3750;
+  --secondary-foreground: #F3F4F6;
+  --muted: #2C3750;
+  --muted-foreground: #A8B0BF;
+  --accent: #2C3750;
+  --accent-foreground: #F3F4F6;
+  --destructive: #FF6B73;
+  --destructive-foreground: #111827;
+  --border: #2C3750;
+  --input: #2C3750;
+  --ring: #8F98F5;
+  --sidebar: #1B2437;
+  --sidebar-foreground: #F3F4F6;
+  --sidebar-primary: #8F98F5;
+  --sidebar-primary-foreground: #111827;
+  --sidebar-accent: #2C3750;
+  --sidebar-accent-foreground: #F3F4F6;
+  --sidebar-border: #2C3750;
+  --sidebar-ring: #8F98F5;
+}
