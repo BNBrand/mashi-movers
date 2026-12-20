@@ -35,8 +35,10 @@ export default function Hero() {
                     </div>
 
                     <div className="relative mx-auto w-full max-w-md pb-10 lg:max-w-none">
-                        <img src={photo('crew-and-hot-tub-on-lift')} alt="Our crew lifting a wrapped hot tub onto a truck" width={844} height={1500}
-                            className="aspect-[4/5] w-full rounded-3xl border-4 border-white/25 object-cover shadow-2xl" />
+                        <img src={photo('crew-and-hot-tub-on-lift')} srcSet={`${photo('crew-and-hot-tub-on-lift-sm')} 560w, ${photo('crew-and-hot-tub-on-lift')} 844w`}
+                            sizes="(min-width: 1024px) 480px, (min-width: 640px) 448px, 100vw" fetchPriority="high" decoding="async"
+                            alt="Our crew lifting a wrapped hot tub onto a truck" width={844} height={1500}
+                            className="aspect-[4/5] w-full rounded-3xl border-4 border-white/25 bg-white/10 object-cover shadow-2xl" />
                         <img src={photo('truck-with-ramp-and-load', true)} alt="Our truck with a full load and the ramp down" width={360} height={480}
                             className="absolute bottom-0 -left-3 aspect-[3/4] w-36 rounded-2xl border-4 border-white object-cover shadow-xl sm:-left-8 sm:w-44" />
                         <div className="absolute top-5 -right-2 rounded-2xl bg-white px-4 py-2.5 text-[#111827] shadow-xl sm:-right-4">
